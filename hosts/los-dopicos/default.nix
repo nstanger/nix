@@ -53,7 +53,6 @@ in {
         brews = import (append homebrew-path "homebrew-brews-common.nix") ++ [
         ];
         casks = import (append homebrew-path "homebrew-casks-common.nix") ++ [
-            # "android-file-transfer"
             # "apparency"
             # "arq"
             # "carbon-copy-cloner"
