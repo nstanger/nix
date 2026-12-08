@@ -113,7 +113,7 @@ in {
                 # SOFTWARE
                 android-tools
                 macpm # Apple Silicon only
-                whisper-cpp
+                # whisper-cpp
                 tart
                 tvnamer #TESTING
                 typst
