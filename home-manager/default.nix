@@ -89,7 +89,7 @@ in
             openssl
             rlwrap
             rsync
-            silver-searcher
+            silver-searcher-ng
             virtualenv
             wget
             zsh-completions
