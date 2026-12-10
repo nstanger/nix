@@ -38,6 +38,7 @@
     "temurin@21"
     "temurin@25"
     # "thaw"
+    "trilium-notes"
     "vlc"
     "wordservice"
     "zoom"
