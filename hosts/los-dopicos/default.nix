@@ -39,15 +39,18 @@ in {
 
     # Los Dopicos uses the Lix installer.
     nix = {
-        enable = false;
+        enable = true;
         # optimise.automatic = true;
-        # settings = {
-        #     bash-prompt-prefix = "(nix:$name)\\040";
-        #     build-users-group = "nixbld";
-        #     experimental-features = [ "nix-command" "flakes" "auto-allocate-uids" ];
-        #     extra-nix-path = "nixpkgs=flake:nixpkgs";
-        # };
+        settings = {
+            bash-prompt-prefix = "(nix:$name)\\040";
+            build-users-group = "nixbld";
+            experimental-features = [ "nix-command" "flakes" "auto-allocate-uids" ];
+            extra-nix-path = "nixpkgs=flake:nixpkgs";
+        };
     };
+
+    # Match the macOS nixbld group GID created by Lix
+    ids.gids.nixbld = 350;
 
     homebrew = {
         brews = import (append homebrew-path "homebrew-brews-common.nix") ++ [
