@@ -204,124 +204,43 @@
         "slogin"
         "telnet"
     ];
-    # among other things, delete ^2 through ^8 as those are used to
-    # switch workspaces
+    # Use the "Natural Text Editing" preset (don't need Terminal.app
+    # compatibility).
+    # Remove ^2 through ^8 as those are used globally to switch workspaces.
+    # Hmm, this doesn't seem to overwrite existing mappings, may need to
+    # manually set the preset in iTerm first.
     "Keyboard Map" = {
-        "0x2d-0x40000" = {
-            Action = 11;
-            Text = "0x1f";
-        };
-        "0x5e-0x60000" = {
-            Action = 11;
-            Text = "0x1e";
-        };
-        "0x7f-0x80000-0x33" = {
-            Action = 10;
-            Label = "";
-            Text = "\\177";
-            Version = 1;
-        };
-        "0xf700-0x220000" = {
-            Action = 10;
-            Text = "[A";
-        };
-        "0xf700-0x240000" = {
-            Action = 10;
-            Text = "[A";
-        };
-        "0xf700-0x260000" = {
-            Action = 10;
-            Text = "[A";
-        };
-        "0xf700-0x280000" = {
-            Action = 10;
-            Text = "[A";
-        };
-        "0xf701-0x220000" = {
-            Action = 10;
-            Text = "[B";
-        };
-        "0xf701-0x240000" = {
-            Action = 10;
-            Text = "[B";
-        };
-        "0xf701-0x260000" = {
-            Action = 10;
-            Text = "[B";
-        };
-        "0xf701-0x280000" = {
-            Action = 10;
-            Text = "[B";
-        };
-        "0xf702-0x220000" = {
-            Action = 10;
-            Text = "[D";
-        };
-        "0xf702-0x240000" = {
-            Action = 10;
-            Text = "[5D";
-        };
-        "0xf702-0x260000" = {
-            Action = 11;
-            Text = "0x1b 0x1b 0x5b 0x44";
+        "0xf728-0x0" = {
+            "Action" = 11;
+            "Text" = "0x4";
         };
         "0xf702-0x280000" = {
-            Action = 10;
-            Text = "b";
+            "Action" = 10;
+            "Text" = "b";
         };
-        "0xf703-0x220000" = {
-            Action = 10;
-            Text = "[C";
-        };
-        "0xf703-0x240000" = {
-            Action = 10;
-            Text = "[5C";
-        };
-        "0xf703-0x260000" = {
-            Action = 10;
-            Text = "[C";
+        "0xf702-0x300000" = {
+            "Action" = 11;
+            "Text" = "0x1";
         };
         "0xf703-0x280000" = {
-            Action = 10;
-            Text = "f";
+            "Action" = 10;
+            "Text" = "f";
         };
-        "0xf708-0x20000" = {
-            Action = 10;
-            Text = "[25~";
+        "0xf728-0x80000" = {
+            "Action" = 10;
+            "Text" = "d";
         };
-        "0xf709-0x20000" = {
-            Action = 10;
-            Text = "[26~";
+        "0x7f-0x100000" = {
+            "Action" = 11;
+            "Text" = "0x15";
         };
-        "0xf70a-0x20000" = {
-            Action = 10;
-            Text = "[28~";
+        "0xf703-0x300000" = {
+            "Action" = 11;
+            "Text" = "0x5";
         };
-        "0xf70b-0x20000" = {
-            Action = 10;
-            Text = "[29~";
-        };
-        "0xf728-0x80000-0x75" = {
-            Action = 10;
-            Label = "";
-            Text = "(";
-            Version = 1;
-        };
-        "0xf729-0x20000" = {
-            Action = 10;
-            Text = "[H";
-        };
-        "0xf729-0x40000" = {
-            Action = 5;
-            Text = "";
-        };
-        "0xf72b-0x20000" = {
-            Action = 10;
-            Text = "[F";
-        };
-        "0xf72b-0x40000" = {
-            Action = 4;
-            Text = "";
+        "0x7f-0x80000" = {
+            "Action" = 11;
+            "Text" = "0x1b 0x7f";
         };
     };
     "Left Option Key Changeable" = 0;
