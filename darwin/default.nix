@@ -156,9 +156,6 @@ in {
                 # will probably also be gone by then anyway.
                 sudo defaults write "/Library/Preferences/com.apple.mail.plist" EnableBundles 1
 
-                # Enable CUPS web interface.
-                cupsctl WebInterface=yes
-
                 echo "activating extra user preferences..."
 
                 # Close any open System Preferences panes, to prevent them from overriding

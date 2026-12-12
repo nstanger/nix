@@ -13,6 +13,27 @@ let
     inherit (lib.attrsets) foldlAttrs;
     inherit (paths) defaults-path configs-path;
 
+    # NOTE TO SELF: Use nurl to determine the hashes for GitHub packages:
+    # nurl [repo url] [commit hash]
+
+    # Apple has removed the CUPS web interface in macOS 27 Golden Gate.
+    cups-webui = pkgs.stdenv.mkDerivation {
+        name = "cups-webui";
+        src = pkgs.fetchFromGitHub {
+            owner = "PaperCutSoftware";
+            repo = "cups-web-interface";
+            rev = "0cb42ce5580216c5dd3a53980e8565936a7d6dc2";
+            hash = "sha256-4o26THWvaDv9QGXgZ23K18w7DLeJ3fBY204/mec6bTQ=";
+        };
+        dontPatch = true;
+        dontConfigure = true;
+        dontBuild = true;
+        installPhase = ''
+            mkdir -p $out/bin
+            cp bin/cups-webui $out/bin
+        '';
+    };
+
     hashdiff = pkgs.stdenv.mkDerivation rec {
         name = "hashdiff";
         src = pkgs.fetchgit {
@@ -20,6 +41,9 @@ let
             rev = "refs/tags/1.0";
             hash = "sha256-WxHe8IYuExJqfP57lzWL7KWhHuJlt90FV4v70pnyeNs=";
         };
+        dontPatch = true;
+        dontConfigure = true;
+        dontBuild = true;
         installPhase = ''
             mkdir -p $out/bin
             cp hashdiff $out/bin
@@ -73,6 +97,7 @@ in
         packages = with pkgs; [
             # SOFTWARE
             bfg-repo-cleaner
+            cups-webui
             dos2unix
             exiftool
             eza
